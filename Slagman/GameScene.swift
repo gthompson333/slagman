@@ -139,16 +139,19 @@ class GameScene: SKScene, SKPhysicsContactDelegate {
   
   // MARK: - Setup Methods
   private func setupCoreMotion() {
+    guard motionManager.isAccelerometerAvailable else {
+      return
+    }
+
     motionManager.accelerometerUpdateInterval = 0.2
     
-    motionManager.startAccelerometerUpdates(to: OperationQueue()) { [weak self] accelerometerData, error in
-      guard error == nil else {
-        assertionFailure("Error during Accelerometer callback: \(String(describing: error))")
+    motionManager.startAccelerometerUpdates(to: .main) { [weak self] accelerometerData, error in
+      if let error = error {
+        print("Accelerometer update error: \(error.localizedDescription)")
         return
       }
       
       guard let accelerometerData = accelerometerData else {
-        assertionFailure("Data returned from Accelerometer callback is nil.")
         return
       }
       

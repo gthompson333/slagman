@@ -7,7 +7,6 @@
 //
 
 import SpriteKit
-import StoreKit
 
 class ChallengeCompletedScene: SKScene {
   var nodesSlagLabel: SKLabelNode!
@@ -33,16 +32,6 @@ class ChallengeCompletedScene: SKScene {
     SessionData.sharedInstance.freestyleChallenge += 1
     print("Saving to session data, freestyle challenge number: \(SessionData.sharedInstance.freestyleChallenge)")
     SessionData.saveData()
-    
-    NotificationCenter.default.addObserver(self, selector: #selector(ChallengeCompletedScene.handlePurchaseNotification(_:)),
-                                           name: NSNotification.Name(rawValue: IAPHelper.IAPHelperPurchaseNotification),
-                                           object: nil)
-
-  }
-  
-  @objc func handlePurchaseNotification(_ notification: Notification) {
-    SessionData.sharedInstance.loadInAppPurchaseState()
-    presentNextScene()
   }
   
   deinit {
@@ -50,124 +39,7 @@ class ChallengeCompletedScene: SKScene {
   }
   
   override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
-    switch SessionData.sharedInstance.freestyleChallenge {
-    case 12 ... 20:
-      let item = SessionData.sharedInstance.travels[1]
-      
-      if (item["locked"] as! Bool) == true {
-        let alert = UIAlertController(title: "Show me the money!", message: "Do you wish to purchase the rest of the collection of challenges known as The Chronicles of Slagman?", preferredStyle: .alert)
-        
-        alert.addAction(UIAlertAction(title: "Yeah!", style: .default, handler: { _ in
-          if SlagProducts.inAppHelper.products.count > 0 {
-            var travelProduct: SKProduct?
-            
-            for product in SlagProducts.inAppHelper.products {
-              if product.productIdentifier == SlagProducts.chroniclesSlagmanProductID {
-                travelProduct = product
-                break
-              }
-            }
-            
-            if let travelProduct = travelProduct {
-              SlagProducts.inAppHelper.buyProduct(travelProduct)
-            }
-          } else {
-            let alert = UIAlertController(title: "Are You Online?", message: "Unable to complete the purchase.  Please ensure you are connected to the internet.", preferredStyle: .alert)
-            alert.addAction(UIAlertAction(title: "OK", style: .cancel, handler: nil))
-            self.gameViewController?.present(alert, animated: true, completion: nil)
-          }
-        }))
-        
-        alert.addAction(UIAlertAction(title: "No!", style: .default, handler: { _ in
-          SessionData.sharedInstance.freestyleChallenge -= 1
-          print("Saving to session data, freestyle challenge number: \(SessionData.sharedInstance.freestyleChallenge)")
-          SessionData.saveData()
-          self.gameViewController?.transitionToHome()
-        }))
-        
-        gameViewController?.present(alert, animated: true, completion: nil)
-      } else {
-        presentNextScene()
-      }
-    case 22 ... 30:
-      let item = SessionData.sharedInstance.travels[2]
-      
-      if (item["locked"] as! Bool) == true {
-        let alert = UIAlertController(title: "Show me the money!", message: "Do you wish to purchase the rest of the collection of challenges known as Slag Physics?", preferredStyle: .alert)
-        
-        alert.addAction(UIAlertAction(title: "Yeah!", style: .default, handler: { _ in
-          if SlagProducts.inAppHelper.products.count > 0 {
-            var travelProduct: SKProduct?
-            
-            for product in SlagProducts.inAppHelper.products {
-              if product.productIdentifier == SlagProducts.slagPhysicsProductID {
-                travelProduct = product
-                break
-              }
-            }
-            
-            if let travelProduct = travelProduct {
-              SlagProducts.inAppHelper.buyProduct(travelProduct)
-            }
-          } else {
-            let alert = UIAlertController(title: "Are You Online?", message: "Unable to complete the purchase.  Please ensure you are connected to the internet.", preferredStyle: .alert)
-            alert.addAction(UIAlertAction(title: "OK", style: .cancel, handler: nil))
-            self.gameViewController?.present(alert, animated: true, completion: nil)
-          }
-        }))
-        
-        alert.addAction(UIAlertAction(title: "No!", style: .default, handler: { _ in
-          SessionData.sharedInstance.freestyleChallenge -= 1
-          print("Saving to session data, freestyle challenge number: \(SessionData.sharedInstance.freestyleChallenge)")
-          SessionData.saveData()
-          self.gameViewController?.transitionToHome()
-        }))
-        
-        gameViewController?.present(alert, animated: true, completion: nil)
-      } else {
-        presentNextScene()
-      }
-    case 32 ... 40:
-      let item = SessionData.sharedInstance.travels[3]
-      
-      if (item["locked"] as! Bool) == true {
-        let alert = UIAlertController(title: "Show me the money!", message: "Do you wish to purchase the rest of the collection of challenges known as The Slag Recipes?", preferredStyle: .alert)
-        
-        alert.addAction(UIAlertAction(title: "Yeah!", style: .default, handler: { _ in
-          if SlagProducts.inAppHelper.products.count > 0 {
-            var travelProduct: SKProduct?
-            
-            for product in SlagProducts.inAppHelper.products {
-              if product.productIdentifier == SlagProducts.slagRecipesProductID {
-                travelProduct = product
-                break
-              }
-            }
-            
-            if let travelProduct = travelProduct {
-              SlagProducts.inAppHelper.buyProduct(travelProduct)
-            }
-          } else {
-            let alert = UIAlertController(title: "Are You Online?", message: "Unable to complete the purchase.  Please ensure you are connected to the internet.", preferredStyle: .alert)
-            alert.addAction(UIAlertAction(title: "OK", style: .cancel, handler: nil))
-            self.gameViewController?.present(alert, animated: true, completion: nil)
-          }
-        }))
-        
-        alert.addAction(UIAlertAction(title: "No!", style: .default, handler: { _ in
-          SessionData.sharedInstance.freestyleChallenge -= 1
-          print("Saving to session data, freestyle challenge number: \(SessionData.sharedInstance.freestyleChallenge)")
-          SessionData.saveData()
-          self.gameViewController?.transitionToHome()
-        }))
-        
-        gameViewController?.present(alert, animated: true, completion: nil)
-      } else {
-        presentNextScene()
-      }
-    default:
-      presentNextScene()
-    }
+    presentNextScene()
   }
   
   func presentNextScene() {

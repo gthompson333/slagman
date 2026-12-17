@@ -36,18 +36,7 @@ class SlagChallengesViewController: UITableViewController {
   override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
     let cell = tableView.dequeueReusableCell(withIdentifier: "challengecell", for: indexPath)
     let nameLabel = cell.viewWithTag(1) as! UILabel
-    let lockImageview = cell.viewWithTag(2) as! UIImageView
-    
-    let item = SessionData.sharedInstance.travelChallenges[selectedTravelsIndex][indexPath.row]
-    nameLabel.text = (item["name"] as! String)
-    
-    if (item["locked"] as! Bool) == true {
-      cell.isUserInteractionEnabled = false
-      lockImageview.isHidden = false
-    } else {
-      cell.isUserInteractionEnabled = true
-      lockImageview.isHidden = true
-    }
+    nameLabel.text = SessionData.sharedInstance.travelChallenges[selectedTravelsIndex][indexPath.row]
     
     return cell
   }

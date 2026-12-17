@@ -170,44 +170,20 @@
                                     <autoresizingMask key="autoresizingMask"/>
                                     <subviews>
                                         <label opaque="NO" userInteractionEnabled="NO" tag="1" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Slag Travels 1" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tjd-b7-6tz">
-                                            <rect key="frame" x="84" y="26" width="207" height="38"/>
+                                            <rect key="frame" x="20" y="26" width="335" height="38"/>
                                             <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="30"/>
                                             <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
                                             <nil key="highlightedColor"/>
                                         </label>
-                                        <imageView userInteractionEnabled="NO" tag="2" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lock" translatesAutoresizingMaskIntoConstraints="NO" id="Gi8-GM-jhj">
-                                            <rect key="frame" x="20" y="29" width="32" height="32"/>
-                                            <constraints>
-                                                <constraint firstAttribute="height" constant="32" id="XpD-bQ-O4l"/>
-                                                <constraint firstAttribute="width" constant="32" id="zrc-qM-Sbt"/>
-                                            </constraints>
-                                        </imageView>
-                                        <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ouq-fH-ZDc">
-                                            <rect key="frame" x="304" y="22.666666666666671" width="51" height="45"/>
-                                            <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="25"/>
-                                            <state key="normal" title="Buy!">
-                                                <color key="titleColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                            </state>
-                                            <connections>
-                                                <action selector="buyButtonTapped:" destination="xmV-jL-yf6" eventType="touchUpInside" id="tp6-GT-TY4"/>
-                                            </connections>
-                                        </button>
                                     </subviews>
                                     <constraints>
-                                        <constraint firstItem="Gi8-GM-jhj" firstAttribute="centerY" secondItem="tjd-b7-6tz" secondAttribute="centerY" id="11U-1a-pd0"/>
-                                        <constraint firstItem="Ouq-fH-ZDc" firstAttribute="leading" secondItem="tjd-b7-6tz" secondAttribute="trailing" constant="13" id="1k4-JG-Jod"/>
-                                        <constraint firstItem="Ouq-fH-ZDc" firstAttribute="centerY" secondItem="bzh-3s-GiK" secondAttribute="centerY" id="WvT-9b-svA"/>
                                         <constraint firstItem="tjd-b7-6tz" firstAttribute="top" secondItem="bzh-3s-GiK" secondAttribute="topMargin" constant="15" id="cv7-rW-dcn"/>
-                                        <constraint firstItem="Ouq-fH-ZDc" firstAttribute="trailing" secondItem="bzh-3s-GiK" secondAttribute="trailingMargin" id="eQA-yy-M2s"/>
-                                        <constraint firstItem="tjd-b7-6tz" firstAttribute="centerX" secondItem="bzh-3s-GiK" secondAttribute="centerX" id="ph8-ZV-CkC"/>
-                                        <constraint firstItem="tjd-b7-6tz" firstAttribute="leading" secondItem="Gi8-GM-jhj" secondAttribute="trailing" constant="32" id="vfX-pA-tft"/>
-                                        <constraint firstItem="Gi8-GM-jhj" firstAttribute="leading" secondItem="bzh-3s-GiK" secondAttribute="leadingMargin" id="wAA-qn-hbc"/>
+                                        <constraint firstItem="tjd-b7-6tz" firstAttribute="leading" secondItem="bzh-3s-GiK" secondAttribute="leadingMargin" id="vfX-pA-tft"/>
+                                        <constraint firstItem="tjd-b7-6tz" firstAttribute="trailing" secondItem="bzh-3s-GiK" secondAttribute="trailingMargin" id="eQA-yy-M2s"/>
                                         <constraint firstAttribute="bottomMargin" secondItem="tjd-b7-6tz" secondAttribute="bottom" constant="15" id="ypx-yi-5OY"/>
                                     </constraints>
                                 </tableViewCellContentView>
                                 <connections>
-                                    <outlet property="buyButton" destination="Ouq-fH-ZDc" id="mYc-Fl-8d2"/>
-                                    <outlet property="lockImageView" destination="Gi8-GM-jhj" id="Sd6-tr-R6i"/>
                                     <outlet property="nameLabel" destination="tjd-b7-6tz" id="Dub-zG-EJ6"/>
                                     <segue destination="iMM-bU-gLc" kind="show" identifier="showtravelchallenges" id="FUE-Qc-k5R"/>
                                 </connections>
@@ -248,27 +224,18 @@
                                     <rect key="frame" x="0.0" y="0.0" width="375" height="90"/>
                                     <autoresizingMask key="autoresizingMask"/>
                                     <subviews>
-                                        <imageView userInteractionEnabled="NO" tag="2" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lock" translatesAutoresizingMaskIntoConstraints="NO" id="5Vg-bP-iNj">
-                                            <rect key="frame" x="20" y="29" width="32" height="32"/>
-                                            <constraints>
-                                                <constraint firstAttribute="height" constant="32" id="kCU-oQ-ppA"/>
-                                                <constraint firstAttribute="width" constant="32" id="ta4-xo-ZRP"/>
-                                            </constraints>
-                                        </imageView>
                                         <label opaque="NO" userInteractionEnabled="NO" tag="1" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Can You Slag?" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yj8-Me-AoN">
-                                            <rect key="frame" x="84" y="26" width="207" height="38"/>
+                                            <rect key="frame" x="20" y="26" width="335" height="38"/>
                                             <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="30"/>
                                             <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
                                             <nil key="highlightedColor"/>
                                         </label>
                                     </subviews>
                                     <constraints>
-                                        <constraint firstItem="5Vg-bP-iNj" firstAttribute="centerY" secondItem="yj8-Me-AoN" secondAttribute="centerY" id="3uZ-rp-Hp2"/>
-                                        <constraint firstItem="yj8-Me-AoN" firstAttribute="centerX" secondItem="ZPG-Tw-BSg" secondAttribute="centerX" id="4qh-LJ-Whg"/>
                                         <constraint firstAttribute="bottomMargin" secondItem="yj8-Me-AoN" secondAttribute="bottom" constant="15" id="9UX-sb-XfG"/>
-                                        <constraint firstItem="5Vg-bP-iNj" firstAttribute="leading" secondItem="ZPG-Tw-BSg" secondAttribute="leadingMargin" id="LU3-sg-Nae"/>
+                                        <constraint firstItem="yj8-Me-AoN" firstAttribute="leading" secondItem="ZPG-Tw-BSg" secondAttribute="leadingMargin" id="LU3-sg-Nae"/>
+                                        <constraint firstItem="yj8-Me-AoN" firstAttribute="trailing" secondItem="ZPG-Tw-BSg" secondAttribute="trailingMargin" id="4qh-LJ-Whg"/>
                                         <constraint firstItem="yj8-Me-AoN" firstAttribute="top" secondItem="ZPG-Tw-BSg" secondAttribute="topMargin" constant="15" id="aea-fT-1DC"/>
-                                        <constraint firstItem="yj8-Me-AoN" firstAttribute="leading" secondItem="5Vg-bP-iNj" secondAttribute="trailing" constant="32" id="lAO-9C-05b"/>
                                     </constraints>
                                 </tableViewCellContentView>
                             </tableViewCell>
@@ -381,18 +348,10 @@
                                     <segue destination="lz0-KJ-1Bh" kind="presentation" modalPresentationStyle="fullScreen" id="Ebi-Z4-9gM"/>
                                 </connections>
                             </button>
-                            <imageView userInteractionEnabled="NO" tag="2" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lock" translatesAutoresizingMaskIntoConstraints="NO" id="84O-DC-E8m">
-                                <rect key="frame" x="295" y="710" width="32" height="32"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="32" id="1rC-P7-arp"/>
-                                    <constraint firstAttribute="height" constant="32" id="ETC-em-z9G"/>
-                                </constraints>
-                            </imageView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="36p-BL-qFc"/>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                         <constraints>
-                            <constraint firstItem="84O-DC-E8m" firstAttribute="centerY" secondItem="tZT-Js-6Z2" secondAttribute="centerY" id="2kH-IO-O7l"/>
                             <constraint firstItem="6Po-CA-zuj" firstAttribute="centerX" secondItem="e2a-c9-lzM" secondAttribute="centerX" id="5DJ-AL-SlS"/>
                             <constraint firstItem="Twg-cZ-Bnw" firstAttribute="centerY" secondItem="tZT-Js-6Z2" secondAttribute="centerY" id="7d7-qQ-7WL"/>
                             <constraint firstItem="tZT-Js-6Z2" firstAttribute="top" secondItem="6Po-CA-zuj" secondAttribute="bottom" constant="8" id="9Xh-ZL-fXD"/>
@@ -404,7 +363,6 @@
                             <constraint firstItem="36p-BL-qFc" firstAttribute="trailing" secondItem="v0c-PF-J3c" secondAttribute="trailing" constant="10" id="Rew-NN-1fw"/>
                             <constraint firstItem="S41-hc-C3t" firstAttribute="centerX" secondItem="e2a-c9-lzM" secondAttribute="centerX" id="Rva-i6-S4j"/>
                             <constraint firstItem="S41-hc-C3t" firstAttribute="top" secondItem="36p-BL-qFc" secondAttribute="top" constant="10" id="Vgd-SQ-lhr"/>
-                            <constraint firstItem="84O-DC-E8m" firstAttribute="leading" secondItem="tZT-Js-6Z2" secondAttribute="trailing" constant="32" id="WEG-6l-bhy"/>
                             <constraint firstItem="XJl-rm-u0c" firstAttribute="leading" secondItem="36p-BL-qFc" secondAttribute="leading" constant="10" id="X2n-8g-FSD"/>
                             <constraint firstItem="PeR-Wb-3nD" firstAttribute="leading" secondItem="36p-BL-qFc" secondAttribute="leading" id="lOx-Eg-EAK"/>
                             <constraint firstItem="tZT-Js-6Z2" firstAttribute="leading" secondItem="Twg-cZ-Bnw" secondAttribute="trailing" constant="32" id="lc4-as-mbT"/>
@@ -417,7 +375,6 @@
                     <connections>
                         <outlet property="gameCenterButton" destination="S41-hc-C3t" id="Gbd-Bs-mOM"/>
                         <outlet property="slagRunButton" destination="tZT-Js-6Z2" id="vna-dL-Y6p"/>
-                        <outlet property="slagRunLockImage" destination="84O-DC-E8m" id="Ouo-Np-8jU"/>
                         <segue destination="BV1-FR-VrT" kind="presentation" identifier="introductiontogame" modalPresentationStyle="fullScreen" id="gts-kk-kFy"/>
                     </connections>
                 </viewController>
@@ -525,193 +482,6 @@
             </objects>
             <point key="canvasLocation" x="1668" y="-674.21289355322347"/>
         </scene>
-        <!--Slag Product Details-->
-        <scene sceneID="LlS-qO-K9v">
-            <objects>
-                <viewController storyboardIdentifier="productdetailsview" title="Slag Product Details" modalPresentationStyle="overCurrentContext" id="ZDu-p3-QYt" customClass="SlagProductDetailsViewController" customModule="Slagman" sceneMemberID="viewController">
-                    <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="eKE-pI-iKM"/>
-                        <viewControllerLayoutGuide type="bottom" id="8xR-2X-fkX"/>
-                    </layoutGuides>
-                    <view key="view" contentMode="scaleToFill" id="2AX-IX-ylL">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="812"/>
-                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                        <subviews>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cub-UM-s3D">
-                                <rect key="frame" x="12.666666666666657" y="231" width="350" height="350"/>
-                                <subviews>
-                                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="h6s-TL-CIy">
-                                        <rect key="frame" x="15" y="8" width="107" height="100"/>
-                                        <constraints>
-                                            <constraint firstAttribute="width" constant="107" id="RQQ-Oc-fuj"/>
-                                        </constraints>
-                                    </imageView>
-                                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="blU-X4-hXK">
-                                        <rect key="frame" x="130" y="63" width="49" height="45"/>
-                                        <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="25"/>
-                                        <state key="normal" title="Buy!">
-                                            <color key="titleColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                        </state>
-                                        <connections>
-                                            <action selector="buyButtonTapped:" destination="ZDu-p3-QYt" eventType="touchUpInside" id="vEI-4N-r2C"/>
-                                        </connections>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="751" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XAM-KV-GAj">
-                                        <rect key="frame" x="285" y="8" width="50" height="50"/>
-                                        <state key="normal" image="cancel">
-                                            <color key="titleColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                        </state>
-                                        <connections>
-                                            <action selector="dismissButtonTapped:" destination="ZDu-p3-QYt" eventType="touchUpInside" id="18R-ka-H27"/>
-                                        </connections>
-                                    </button>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Product description here." textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XfP-wa-DVC">
-                                        <rect key="frame" x="20" y="136" width="310" height="26"/>
-                                        <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="20"/>
-                                        <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$1.99" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fLa-Qb-aWe">
-                                        <rect key="frame" x="130" y="8" width="57" height="33"/>
-                                        <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="25"/>
-                                        <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
-                                </subviews>
-                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                <constraints>
-                                    <constraint firstItem="blU-X4-hXK" firstAttribute="top" secondItem="fLa-Qb-aWe" secondAttribute="bottom" constant="22" id="1vm-BT-awA"/>
-                                    <constraint firstItem="fLa-Qb-aWe" firstAttribute="top" secondItem="cub-UM-s3D" secondAttribute="top" constant="8" id="3mr-Wh-7Xf"/>
-                                    <constraint firstItem="XAM-KV-GAj" firstAttribute="top" secondItem="cub-UM-s3D" secondAttribute="top" constant="8" id="88G-wO-2UB"/>
-                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="blU-X4-hXK" secondAttribute="trailing" constant="20" symbolic="YES" id="Agj-O5-TOM"/>
-                                    <constraint firstAttribute="bottom" relation="lessThanOrEqual" secondItem="XfP-wa-DVC" secondAttribute="bottom" constant="188" id="G60-Qd-Nbp"/>
-                                    <constraint firstItem="fLa-Qb-aWe" firstAttribute="leading" secondItem="h6s-TL-CIy" secondAttribute="trailing" constant="8" id="HIN-rL-WRi"/>
-                                    <constraint firstItem="h6s-TL-CIy" firstAttribute="leading" secondItem="cub-UM-s3D" secondAttribute="leading" constant="15" id="Hhd-Ty-aLB"/>
-                                    <constraint firstItem="blU-X4-hXK" firstAttribute="leading" secondItem="h6s-TL-CIy" secondAttribute="trailing" constant="8" id="KMr-B1-clw"/>
-                                    <constraint firstItem="XfP-wa-DVC" firstAttribute="top" secondItem="h6s-TL-CIy" secondAttribute="bottom" constant="28" id="Qr1-Es-gib"/>
-                                    <constraint firstAttribute="width" constant="350" id="Wmp-jK-eM8"/>
-                                    <constraint firstItem="XfP-wa-DVC" firstAttribute="leading" secondItem="cub-UM-s3D" secondAttribute="leading" constant="20" id="ZO0-fk-qUG"/>
-                                    <constraint firstAttribute="trailing" secondItem="XAM-KV-GAj" secondAttribute="trailing" constant="15" id="dZk-NN-Umr"/>
-                                    <constraint firstAttribute="height" constant="350" id="fXo-aZ-i9L"/>
-                                    <constraint firstItem="h6s-TL-CIy" firstAttribute="top" secondItem="cub-UM-s3D" secondAttribute="top" constant="8" id="huY-Qa-SGM"/>
-                                    <constraint firstItem="XfP-wa-DVC" firstAttribute="top" secondItem="blU-X4-hXK" secondAttribute="bottom" constant="28" id="kBw-Ub-COO"/>
-                                    <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="fLa-Qb-aWe" secondAttribute="trailing" constant="20" symbolic="YES" id="ngN-IB-JlE"/>
-                                    <constraint firstAttribute="trailing" secondItem="XfP-wa-DVC" secondAttribute="trailing" constant="20" symbolic="YES" id="rwb-c2-d75"/>
-                                </constraints>
-                            </view>
-                        </subviews>
-                        <viewLayoutGuide key="safeArea" id="B7g-AI-04e"/>
-                        <color key="backgroundColor" red="1" green="0.57647058819999997" blue="0.0" alpha="0.5" colorSpace="calibratedRGB"/>
-                        <constraints>
-                            <constraint firstItem="cub-UM-s3D" firstAttribute="centerX" secondItem="2AX-IX-ylL" secondAttribute="centerX" id="fZg-3f-C8w"/>
-                            <constraint firstItem="cub-UM-s3D" firstAttribute="centerY" secondItem="2AX-IX-ylL" secondAttribute="centerY" id="zBx-cm-Cjg"/>
-                        </constraints>
-                    </view>
-                    <navigationItem key="navigationItem" id="sRh-gg-c7e">
-                        <barButtonItem key="rightBarButtonItem" systemItem="done" id="gWo-aO-9Om"/>
-                    </navigationItem>
-                    <connections>
-                        <outlet property="buyButton" destination="blU-X4-hXK" id="10j-VH-BC5"/>
-                        <outlet property="imageView" destination="h6s-TL-CIy" id="vt0-Mp-1R3"/>
-                        <outlet property="priceLabel" destination="fLa-Qb-aWe" id="eHa-ON-cn9"/>
-                        <outlet property="productDescriptionLabel" destination="XfP-wa-DVC" id="02Z-fg-xby"/>
-                    </connections>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="64f-hx-SWR" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="-114.40000000000001" y="-674.21289355322347"/>
-        </scene>
-        <!--Slag Products-->
-        <scene sceneID="hho-Xn-raA">
-            <objects>
-                <tableViewController title="Slag Products" id="DDI-a7-MEQ" customClass="SlagProductsViewController" customModule="Slagman" customModuleProvider="target" sceneMemberID="viewController">
-                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" id="ger-l4-sze">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="812"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                        <prototypes>
-                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="slagproductcell" rowHeight="115" id="cEb-jB-F8P" customClass="SlagProductCell" customModule="Slagman" customModuleProvider="target">
-                                <rect key="frame" x="0.0" y="50" width="375" height="115"/>
-                                <autoresizingMask key="autoresizingMask"/>
-                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="cEb-jB-F8P" id="ulh-s4-slZ">
-                                    <rect key="frame" x="0.0" y="0.0" width="375" height="115"/>
-                                    <autoresizingMask key="autoresizingMask"/>
-                                    <subviews>
-                                        <label opaque="NO" userInteractionEnabled="NO" tag="1" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$1.99" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="idv-mD-jWA">
-                                            <rect key="frame" x="165" y="67.666666666666671" width="45.333333333333343" height="26"/>
-                                            <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="20"/>
-                                            <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                            <nil key="highlightedColor"/>
-                                        </label>
-                                        <label opaque="NO" userInteractionEnabled="NO" tag="1" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" text="Slag Physics" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2jv-gh-JOA">
-                                            <rect key="frame" x="120.66666666666669" y="26.999999999999996" width="134" height="32.666666666666657"/>
-                                            <fontDescription key="fontDescription" name="MarkerFelt-Wide" family="Marker Felt" pointSize="25"/>
-                                            <color key="textColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                            <nil key="highlightedColor"/>
-                                        </label>
-                                    </subviews>
-                                    <constraints>
-                                        <constraint firstAttribute="bottomMargin" secondItem="idv-mD-jWA" secondAttribute="bottom" constant="10.5" id="3Od-S6-HWF"/>
-                                        <constraint firstItem="2jv-gh-JOA" firstAttribute="top" secondItem="ulh-s4-slZ" secondAttribute="topMargin" constant="16" id="Uqm-Fs-1LX"/>
-                                        <constraint firstItem="2jv-gh-JOA" firstAttribute="centerX" secondItem="ulh-s4-slZ" secondAttribute="centerX" id="dgk-aA-8af"/>
-                                        <constraint firstItem="idv-mD-jWA" firstAttribute="centerX" secondItem="ulh-s4-slZ" secondAttribute="centerX" id="jq2-Zu-K6C"/>
-                                        <constraint firstItem="idv-mD-jWA" firstAttribute="top" secondItem="2jv-gh-JOA" secondAttribute="bottom" constant="8" id="o7j-Ym-0G4"/>
-                                    </constraints>
-                                </tableViewCellContentView>
-                                <connections>
-                                    <outlet property="nameLabel" destination="2jv-gh-JOA" id="RFV-A5-1xj"/>
-                                    <outlet property="priceLabel" destination="idv-mD-jWA" id="9ML-me-ogA"/>
-                                    <segue destination="ZDu-p3-QYt" kind="presentation" identifier="showproductdetails" id="cU7-Ej-O2c"/>
-                                </connections>
-                            </tableViewCell>
-                        </prototypes>
-                        <connections>
-                            <outlet property="dataSource" destination="DDI-a7-MEQ" id="PRG-y8-BI3"/>
-                            <outlet property="delegate" destination="DDI-a7-MEQ" id="MPJ-bE-D3I"/>
-                        </connections>
-                    </tableView>
-                    <navigationItem key="navigationItem" id="BNb-pp-xlF">
-                        <barButtonItem key="leftBarButtonItem" title="Done" id="Min-q8-bEO">
-                            <color key="tintColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                            <connections>
-                                <segue destination="4cp-wI-CYt" kind="unwind" unwindAction="unwindToIntroductionWithSender:" id="4IG-xH-ikQ"/>
-                            </connections>
-                        </barButtonItem>
-                        <barButtonItem key="rightBarButtonItem" title="Restore" id="mrv-X9-Qo9">
-                            <color key="tintColor" red="1" green="0.57647058819999997" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                            <connections>
-                                <action selector="restoreButtonTapped:" destination="DDI-a7-MEQ" id="VDz-qd-Ssa"/>
-                            </connections>
-                        </barButtonItem>
-                    </navigationItem>
-                    <connections>
-                        <outlet property="restoreBarButton" destination="mrv-X9-Qo9" id="2q9-M8-K0I"/>
-                    </connections>
-                </tableViewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="9D9-8F-Hqa" userLabel="First Responder" sceneMemberID="firstResponder"/>
-                <exit id="4cp-wI-CYt" userLabel="Exit" sceneMemberID="exit"/>
-            </objects>
-            <point key="canvasLocation" x="-965.60000000000002" y="-674.21289355322347"/>
-        </scene>
-        <!--Navigation Controller-->
-        <scene sceneID="QWf-Dy-Gpk">
-            <objects>
-                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="QeT-4C-HIp" sceneMemberID="viewController">
-                    <toolbarItems/>
-                    <navigationItem key="navigationItem" id="gsy-eC-w6m"/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="QEw-ba-pcY">
-                        <rect key="frame" x="0.0" y="47" width="375" height="44"/>
-                        <autoresizingMask key="autoresizingMask"/>
-                    </navigationBar>
-                    <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="DDI-a7-MEQ" kind="relationship" relationship="rootViewController" id="N1u-Tm-hwh"/>
-                    </connections>
-                </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="1az-8c-XpL" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="-1906.4000000000001" y="-674.21289355322347"/>
-        </scene>
     </scenes>
     <inferredMetricsTieBreakers>
         <segue reference="gts-kk-kFy"/>
@@ -722,7 +492,6 @@
         <image name="freestyle" width="900" height="1300"/>
         <image name="gamecenter" width="50" height="50"/>
         <image name="gregoriust" width="900" height="1300"/>
-        <image name="lock" width="64" height="64"/>
         <image name="question" width="55" height="55"/>
         <image name="settings" width="50" height="50"/>
         <image name="slagrun" width="900" height="1350"/>

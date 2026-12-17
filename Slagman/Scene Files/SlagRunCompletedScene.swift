@@ -58,13 +58,11 @@ class SlagRunCompletedScene: SKScene {
     SessionData.saveData()
     
     if GKLocalPlayer.local.isAuthenticated {
-      let gkscore = GKScore(leaderboardIdentifier: "slagruns")
-      gkscore.value = Int64(SessionData.sharedInstance.slagRunPoints)
-      
+      let score = SessionData.sharedInstance.slagRunPoints
       // Attempt to send the new slag run score to Game Center.
-      GKScore.report([gkscore]) { (error) in
+      GKLeaderboard.submitScore(score, context: 0, player: GKLocalPlayer.local, leaderboardIDs: ["slagruns"]) { error in
         if error == nil {
-          print("GameKit score successfully reported: \(gkscore.value).")
+          print("GameKit score successfully reported: \(score).")
         }
       }
       

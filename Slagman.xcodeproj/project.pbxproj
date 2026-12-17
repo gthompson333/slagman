@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 48;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -90,12 +90,6 @@
 		37D2E9E420635B9200C7523B /* Challenge3.sks in Resources */ = {isa = PBXBuildFile; fileRef = 37D2E9E320635B9100C7523B /* Challenge3.sks */; };
 		37D2E9EA2064103B00C7523B /* SlagNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37D2E9E92064103B00C7523B /* SlagNode.swift */; };
 		37D3F7342057042A00820D83 /* playerdeadexplosion.sks in Resources */ = {isa = PBXBuildFile; fileRef = 37D3F7322057042A00820D83 /* playerdeadexplosion.sks */; };
-		37E0277920BC79AB00DE173B /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 37E0277820BC79AB00DE173B /* StoreKit.framework */; };
-		37E0278020BCF08300DE173B /* IAPHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E0277B20BCF08300DE173B /* IAPHelper.swift */; };
-		37E0278120BCF08300DE173B /* SlagProductDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E0277C20BCF08300DE173B /* SlagProductDetailsViewController.swift */; };
-		37E0278220BCF08300DE173B /* SlagProductCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E0277D20BCF08300DE173B /* SlagProductCell.swift */; };
-		37E0278320BCF08300DE173B /* SlagProducts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E0277E20BCF08300DE173B /* SlagProducts.swift */; };
-		37E0278420BCF08300DE173B /* SlagProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E0277F20BCF08300DE173B /* SlagProductsViewController.swift */; };
 		37E7F58E205238F20076E828 /* boost.wav in Resources */ = {isa = PBXBuildFile; fileRef = 37E7F58D205238F20076E828 /* boost.wav */; };
 		37E7F59C205330710076E828 /* GregoriusViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7F599205330700076E828 /* GregoriusViewController.swift */; };
 		37E7F59D205330710076E828 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7F59A205330710076E828 /* Utilities.swift */; };
@@ -111,6 +105,8 @@
 		37E7F5B4205330830076E828 /* SKTEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7F5A8205330820076E828 /* SKTEffects.swift */; };
 		37E7F5B5205330830076E828 /* SKTTimingFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7F5A9205330820076E828 /* SKTTimingFunctions.swift */; };
 		37E7F5B6205330830076E828 /* Vector3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E7F5AA205330820076E828 /* Vector3.swift */; };
+		37F10002204D9E6500FAEC3E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F10001204D9E6500FAEC3E /* SceneDelegate.swift */; };
+		37F10004204D9E6500FAEC3E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 37F10003204D9E6500FAEC3E /* PrivacyInfo.xcprivacy */; };
 		37F7DED120EBC6BD004081E9 /* crumble.wav in Resources */ = {isa = PBXBuildFile; fileRef = 37F7DED020EBC6BD004081E9 /* crumble.wav */; };
 		37F7DED320EBC9C4004081E9 /* powerboostexplosion.sks in Resources */ = {isa = PBXBuildFile; fileRef = 37F7DED220EBC9C2004081E9 /* powerboostexplosion.sks */; };
 		37F7DED520EBE154004081E9 /* Challenge32.sks in Resources */ = {isa = PBXBuildFile; fileRef = 37F7DED420EBE154004081E9 /* Challenge32.sks */; };
@@ -197,6 +193,7 @@
 		37B4FFC9204D9E6500FAEC3E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		37B4FFCC204D9E6500FAEC3E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		37B4FFCE204D9E6500FAEC3E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		37F10003204D9E6500FAEC3E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		37B5E86820F8FB4C00063408 /* challengefinishexplosion.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = challengefinishexplosion.sks; sourceTree = "<group>"; };
 		37C10D4A2058362300DAF46E /* explosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = explosion.wav; sourceTree = "<group>"; };
 		37CB24292056D989001742D8 /* BoostNode.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BoostNode.swift; sourceTree = "<group>"; };
@@ -220,12 +217,6 @@
 		37D2E9E320635B9100C7523B /* Challenge3.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Challenge3.sks; sourceTree = "<group>"; };
 		37D2E9E92064103B00C7523B /* SlagNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlagNode.swift; sourceTree = "<group>"; };
 		37D3F7322057042A00820D83 /* playerdeadexplosion.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = playerdeadexplosion.sks; sourceTree = "<group>"; };
-		37E0277820BC79AB00DE173B /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
-		37E0277B20BCF08300DE173B /* IAPHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IAPHelper.swift; sourceTree = "<group>"; };
-		37E0277C20BCF08300DE173B /* SlagProductDetailsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SlagProductDetailsViewController.swift; sourceTree = "<group>"; };
-		37E0277D20BCF08300DE173B /* SlagProductCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SlagProductCell.swift; sourceTree = "<group>"; };
-		37E0277E20BCF08300DE173B /* SlagProducts.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SlagProducts.swift; sourceTree = "<group>"; };
-		37E0277F20BCF08300DE173B /* SlagProductsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SlagProductsViewController.swift; sourceTree = "<group>"; };
 		37E7F58D205238F20076E828 /* boost.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = boost.wav; sourceTree = "<group>"; };
 		37E7F599205330700076E828 /* GregoriusViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GregoriusViewController.swift; sourceTree = "<group>"; };
 		37E7F59A205330710076E828 /* Utilities.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
@@ -241,6 +232,7 @@
 		37E7F5A8205330820076E828 /* SKTEffects.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SKTEffects.swift; sourceTree = "<group>"; };
 		37E7F5A9205330820076E828 /* SKTTimingFunctions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SKTTimingFunctions.swift; sourceTree = "<group>"; };
 		37E7F5AA205330820076E828 /* Vector3.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Vector3.swift; sourceTree = "<group>"; };
+		37F10001204D9E6500FAEC3E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		37F7DED020EBC6BD004081E9 /* crumble.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = crumble.wav; sourceTree = "<group>"; };
 		37F7DED220EBC9C2004081E9 /* powerboostexplosion.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = powerboostexplosion.sks; sourceTree = "<group>"; };
 		37F7DED420EBE154004081E9 /* Challenge32.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; name = Challenge32.sks; path = "Slagman/Scenes/Travels/Travels 3/Challenge32.sks"; sourceTree = SOURCE_ROOT; };
@@ -262,6 +254,7 @@
 		37F8853920AC81EB00B1100F /* Challenge30.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Challenge30.sks; sourceTree = "<group>"; };
 		37F8853A20AC81EB00B1100F /* Challenge29.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Challenge29.sks; sourceTree = "<group>"; };
 		37FF895020CAD5EF003F6F00 /* SlagTravelCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlagTravelCell.swift; sourceTree = "<group>"; };
+		650E635830D467AA00B3FDC6 /* Slagman.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Slagman.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -269,7 +262,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				37E0277920BC79AB00DE173B /* StoreKit.framework in Frameworks */,
 				37F8853020A93C5E00B1100F /* GameKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -459,13 +451,16 @@
 		37B4FFBB204D9E6500FAEC3E /* Slagman */ = {
 			isa = PBXGroup;
 			children = (
+				650E635830D467AA00B3FDC6 /* Slagman.entitlements */,
 				37B4FFBC204D9E6500FAEC3E /* AppDelegate.swift */,
+				37F10001204D9E6500FAEC3E /* SceneDelegate.swift */,
 				37B4FFC4204D9E6500FAEC3E /* GameViewController.swift */,
 				37B4FFC2204D9E6500FAEC3E /* GameScene.swift */,
 				37B4FFC6204D9E6500FAEC3E /* Main.storyboard */,
 				37B4FFC9204D9E6500FAEC3E /* Assets.xcassets */,
 				37B4FFCB204D9E6500FAEC3E /* LaunchScreen.storyboard */,
 				37B4FFCE204D9E6500FAEC3E /* Info.plist */,
+				37F10003204D9E6500FAEC3E /* PrivacyInfo.xcprivacy */,
 				375EFC06207A9277008CCA70 /* Scene Files */,
 				37E7F597205330700076E828 /* View Controllers */,
 				375EFC30208794CA008CCA70 /* Other Swift Files */,
@@ -474,7 +469,6 @@
 				376F708D2054B05100A9785D /* Particles */,
 				37A0DBF0204F12300046715C /* Sounds */,
 				37E7F59E205330820076E828 /* SKTUtils */,
-				37E0277A20BCEFF500DE173B /* InAppPurchase */,
 			);
 			path = Slagman;
 			sourceTree = "<group>";
@@ -559,18 +553,6 @@
 			path = Travels;
 			sourceTree = "<group>";
 		};
-		37E0277A20BCEFF500DE173B /* InAppPurchase */ = {
-			isa = PBXGroup;
-			children = (
-				37E0277B20BCF08300DE173B /* IAPHelper.swift */,
-				37E0277E20BCF08300DE173B /* SlagProducts.swift */,
-				37E0277F20BCF08300DE173B /* SlagProductsViewController.swift */,
-				37E0277C20BCF08300DE173B /* SlagProductDetailsViewController.swift */,
-				37E0277D20BCF08300DE173B /* SlagProductCell.swift */,
-			);
-			path = InAppPurchase;
-			sourceTree = "<group>";
-		};
 		37E7F597205330700076E828 /* View Controllers */ = {
 			isa = PBXGroup;
 			children = (
@@ -606,7 +588,6 @@
 		37F8852E20A93C5E00B1100F /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				37E0277820BC79AB00DE173B /* StoreKit.framework */,
 				37F8852F20A93C5E00B1100F /* GameKit.framework */,
 			);
 			name = Frameworks;
@@ -638,8 +619,9 @@
 		37B4FFB1204D9E6500FAEC3E /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
+				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 0920;
-				LastUpgradeCheck = 1340;
+				LastUpgradeCheck = 2730;
 				ORGANIZATIONNAME = "Gregorius T";
 				TargetAttributes = {
 					37B4FFB8204D9E6500FAEC3E = {
@@ -648,9 +630,6 @@
 						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
 							com.apple.GameCenter.iOS = {
-								enabled = 1;
-							};
-							com.apple.InAppPurchase = {
 								enabled = 1;
 							};
 						};
@@ -680,6 +659,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				37F10004204D9E6500FAEC3E /* PrivacyInfo.xcprivacy in Resources */,
 				37D1DC9020A56E9D00034FB4 /* BoostGateCenterBlue.sks in Resources */,
 				37B02F7C2068C93C00F0F921 /* proximityexplosion.sks in Resources */,
 				37D2E9E420635B9200C7523B /* Challenge3.sks in Resources */,
@@ -779,9 +759,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				37E0278320BCF08300DE173B /* SlagProducts.swift in Sources */,
 				37D2E9E22062DA4100C7523B /* IntroductionViewController.swift in Sources */,
-				37E0278420BCF08300DE173B /* SlagProductsViewController.swift in Sources */,
 				37E7F5AD205330830076E828 /* CGVector+Extensions.swift in Sources */,
 				37D2E9EA2064103B00C7523B /* SlagNode.swift in Sources */,
 				375EFBFE207805E7008CCA70 /* SessionData.swift in Sources */,
@@ -792,7 +770,6 @@
 				37B4FFC3204D9E6500FAEC3E /* GameScene.swift in Sources */,
 				37E7F5AC205330830076E828 /* CGPoint+Extensions.swift in Sources */,
 				37FF895120CAD5EF003F6F00 /* SlagTravelCell.swift in Sources */,
-				37E0278220BCF08300DE173B /* SlagProductCell.swift in Sources */,
 				37E7F5B0205330830076E828 /* SKAction+SpecialEffects.swift in Sources */,
 				37B4FFC5204D9E6500FAEC3E /* GameViewController.swift in Sources */,
 				37E7F5B5205330830076E828 /* SKTTimingFunctions.swift in Sources */,
@@ -806,13 +783,12 @@
 				375EFBFC20754D41008CCA70 /* SlagChallengesViewController.swift in Sources */,
 				37E7F5B4205330830076E828 /* SKTEffects.swift in Sources */,
 				37B02F84206C21B400F0F921 /* HUD.swift in Sources */,
-				37E0278020BCF08300DE173B /* IAPHelper.swift in Sources */,
 				375EFBFA207477EF008CCA70 /* SlagTravelsViewController.swift in Sources */,
 				37E7F5B6205330830076E828 /* Vector3.swift in Sources */,
 				375EFBF220729402008CCA70 /* SettingsViewController.swift in Sources */,
-				37E0278120BCF08300DE173B /* SlagProductDetailsViewController.swift in Sources */,
 				37146506205B0BEA00D574D4 /* ChallengeCompletedScene.swift in Sources */,
 				37B4FFBD204D9E6500FAEC3E /* AppDelegate.swift in Sources */,
+				37F10002204D9E6500FAEC3E /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -873,8 +849,10 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DTQ32WH2S5;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -893,6 +871,7 @@
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -933,8 +912,10 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DTQ32WH2S5;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -946,7 +927,9 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 14.7;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -955,16 +938,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Slagman/Slagman.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = BSRP34SCGL;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Slagman/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.6;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.arcade-games";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gregoriust.slagman;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
@@ -976,16 +963,20 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Slagman/Slagman.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = BSRP34SCGL;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Slagman/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.6;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.arcade-games";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.gregoriust.slagman;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;

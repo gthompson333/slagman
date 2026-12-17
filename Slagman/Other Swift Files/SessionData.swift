@@ -9,56 +9,60 @@
 import Foundation
 import GameKit
 
-class SessionData: NSObject, NSCoding {
+class SessionData: NSObject, NSSecureCoding {
+  static var supportsSecureCoding: Bool { true }
   static let sharedInstance = SessionData.loadData()
   
-  var travels = [["name" : "The Slag Journeys", "locked" : false],
-                     ["name" : "The Chronicles of Slagman", "locked" : true],
-                     ["name" : "Slag Physics", "locked" : true],
-                     ["name" : "The Slag Recipes", "locked" : true]]
+  let travels = [
+    "The Slag Journeys",
+    "The Chronicles of Slagman",
+    "Slag Physics",
+    "The Slag Recipes"
+  ]
   
-  var travelChallenges = [[["name" : "Learn to Slag", "locked" : false],
-                  ["name" : "Let's Slag", "locked" : false],
-                  ["name" : "Link The Slag", "locked" : false],
-                  ["name" : "Power to The Slag", "locked" : false],
-                  ["name" : "Watch for Slag Mines", "locked" : false],
-                  ["name" : "Slag Gravity", "locked" : false],
-                  ["name" : "Are You Feeling Slaggy?", "locked" : false],
-                  ["name" : "Little Grabby Slags", "locked" : false],
-                  ["name" : "Mr. Slaggy Says Hello", "locked" : false],
-                  ["name" : "Time to Slag Up", "locked" : false],
-                  ["name" : "Bust a Slag Move", "locked" : false]],
-                 [["name" : "It's a Good Day to Slag", "locked" : false],
-                  ["name" : "Slag Hard", "locked" : false],
-                  ["name" : "Slag Harder", "locked" : false],
-                  ["name" : "For a Few Slag More", "locked" : false],
-                  ["name" : "Escape from New Slag", "locked" : false],
-                  ["name" : "Slag Wars", "locked" : false],
-                  ["name" : "The Good, The Bad, and The Slag", "locked" : false],
-                  ["name" : "The Big Slagowski", "locked" : false],
-                  ["name" : "Pulp Slag", "locked" : false],
-                  ["name" : "Guardians of The Slag", "locked" : false]],
-                 [["name" : "Slag Warp", "locked" : false],
-                  ["name" : "Transport the Slag", "locked" : false],
-                  ["name" : "The Slag Principle", "locked" : false],
-                  ["name" : "The Symmetry of Slag", "locked" : false],
-                  ["name" : "The Slag Paradox", "locked" : false],
-                  ["name" : "Slag = MC^Slagged", "locked" : false],
-                  ["name" : "The Slag Continuum", "locked" : false],
-                  ["name" : "The Slag Particle", "locked" : false],
-                  ["name" : "The Quantum Slag", "locked" : false],
-                  ["name" : "The Theory of Slag", "locked" : false]],
-                 [["name" : "Slag Burger", "locked" : false],
-                  ["name" : "Slag Slaganoff", "locked" : false],
-                  ["name" : "Mac and Slag", "locked" : false],
-                  ["name" : "Slag Stew", "locked" : false],
-                  ["name" : "Slaghetti", "locked" : false],
-                  ["name" : "Slag and Beans", "locked" : false],
-                  ["name" : "Prime Slag", "locked" : false],
-                  ["name" : "Slag Souffle", "locked" : false],
-                  ["name" : "Fried Slag", "locked" : false],
-                  ["name" : "Mushy Slags", "locked" : false]
-                  ]]
+  let travelChallenges = [
+    ["Learn to Slag",
+     "Let's Slag",
+     "Link The Slag",
+     "Power to The Slag",
+     "Watch for Slag Mines",
+     "Slag Gravity",
+     "Are You Feeling Slaggy?",
+     "Little Grabby Slags",
+     "Mr. Slaggy Says Hello",
+     "Time to Slag Up",
+     "Bust a Slag Move"],
+    ["It's a Good Day to Slag",
+     "Slag Hard",
+     "Slag Harder",
+     "For a Few Slag More",
+     "Escape from New Slag",
+     "Slag Wars",
+     "The Good, The Bad, and The Slag",
+     "The Big Slagowski",
+     "Pulp Slag",
+     "Guardians of The Slag"],
+    ["Slag Warp",
+     "Transport the Slag",
+     "The Slag Principle",
+     "The Symmetry of Slag",
+     "The Slag Paradox",
+     "Slag = MC^Slagged",
+     "The Slag Continuum",
+     "The Slag Particle",
+     "The Quantum Slag",
+     "The Theory of Slag"],
+    ["Slag Burger",
+     "Slag Slaganoff",
+     "Mac and Slag",
+     "Slag Stew",
+     "Slaghetti",
+     "Slag and Beans",
+     "Prime Slag",
+     "Slag Souffle",
+     "Fried Slag",
+     "Mushy Slags"]
+  ]
   
   var gameMode = GameMode.freestyle {
     didSet {
@@ -82,8 +86,6 @@ class SessionData: NSObject, NSCoding {
   }
   var bestSlagRun = 0
   var challengesTotallySlagged = 0
-  let slagRunModeEnabled = true
-  var unityAdsOn = false
 
   override init() {
     super.init()
@@ -100,13 +102,6 @@ class SessionData: NSObject, NSCoding {
   func encode(with aCoder: NSCoder) {
     aCoder.encode(freestyleChallenge, forKey: "freestylechallenge")
     aCoder.encode(bestSlagRun, forKey: "bestslagrun")
-  }
-  
-  func loadInAppPurchaseState() {
-    travels[1]["locked"] = false
-    travels[2]["locked"] = false
-    travels[3]["locked"] = false
-    unityAdsOn = false
   }
   
   class func saveData() {
@@ -129,7 +124,12 @@ class SessionData: NSObject, NSCoding {
     
     let fileURL = saveURL.appendingPathComponent("data")
     print("Saving: \(fileURL.path)")
-    NSKeyedArchiver.archiveRootObject(sharedInstance, toFile: fileURL.path)
+    do {
+      let data = try NSKeyedArchiver.archivedData(withRootObject: sharedInstance, requiringSecureCoding: true)
+      try data.write(to: fileURL, options: .atomic)
+    } catch {
+      print("Failed to save session data: \(error.localizedDescription)")
+    }
   }
   
   class func loadData() -> SessionData {
@@ -145,7 +145,12 @@ class SessionData: NSObject, NSCoding {
     let url = directory.appendingPathComponent("SessionData/data")
     
     if FileManager.default.fileExists(atPath: url.path) {
-      sessionData = NSKeyedUnarchiver.unarchiveObject(withFile: url.path) as? SessionData
+      do {
+        let data = try Data(contentsOf: url)
+        sessionData = try NSKeyedUnarchiver.unarchivedObject(ofClass: SessionData.self, from: data)
+      } catch {
+        print("Failed to decode session data: \(error.localizedDescription)")
+      }
     }
     
     if sessionData == nil {
